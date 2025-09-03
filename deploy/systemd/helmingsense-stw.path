@@ -1,0 +1,10 @@
+[Unit]
+Description=Trigger DD-STW when inputs change
+
+[Path]
+PathChanged=/home/chris/helmingsense-DD/data/grib_currents/current.grb2
+PathChanged=/home/chris/helmingsense-DD/data/current_route.csv
+PathChanged=/home/chris/helmingsense-DD/config/stw.json
+
+[Install]
+WantedBy=multi-user.target

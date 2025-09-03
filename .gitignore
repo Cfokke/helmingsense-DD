@@ -1,0 +1,9 @@
+
+# DD-STW artifacts and local state
+data/grib_currents/*.grb2
+data/derived/stw/*.csv
+data/derived/stw/*-summary.txt
+logs/*
+!logs/.gitkeep
+config/*.json
+!config/stw.json
